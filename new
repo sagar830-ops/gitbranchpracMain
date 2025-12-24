@@ -1,0 +1,28 @@
+public class Test
+{
+	public static void main(String[] args) 
+	{
+		Session ss = HibernateUtil.getSF().openSession();
+		
+		Account ac = new Account();
+		ac.setAcno(112);
+		ac.setName("SBO");
+		ac.setAddr("karveRoad");
+	
+	
+		Accountplus acp = new Accountplus();
+		acp.setAcpid(4000);
+		acp.setAmount(2000000);
+	    acp.setAccount(ac);
+	    
+		
+	    ac.setAcp(acp);
+		ss.save(ac);
+		ss.save(acp);
+		
+		ss.beginTransaction().commit();
+		
+		
+	}
+
+}
