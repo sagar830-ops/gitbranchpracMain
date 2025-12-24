@@ -5,7 +5,7 @@ public class Test
 		Session ss = HibernateUtil.getSF().openSession();
 		
 		Account ac = new Account();
-		ac.setAcno(112);
+		ac.setAcno(115);
 		ac.setName("SBO");
 		ac.setAddr("karveRoad");
 	
